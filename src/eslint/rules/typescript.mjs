@@ -230,6 +230,8 @@ const rules = /** @type {import('eslint').Linter.RulesRecord} */ ({
   '@typescript-eslint/use-unknown-in-catch-callback-variable': 'error',
   '@typescript-eslint/no-unnecessary-type-conversion': 'error',
   '@typescript-eslint/no-generated-empty-object-type': 'error',
+  // added on a plugin update
+  '@typescript-eslint/no-unsafe-class-instance-assignment': 'error',
 });
 
 export default rules;
