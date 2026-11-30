@@ -57,6 +57,8 @@ const rules = /** @type {import('eslint').Linter.RulesRecord} */ ({
   '@angular-eslint/template/prefer-style-binding': 'error',
   // added on a plugin update
   '@angular-eslint/template/prefer-let-for-async-pipe': 'error',
+  // added on a plugin update
+  '@angular-eslint/template/no-multi-token-class-key': 'error',
 });
 
 export default rules;

@@ -61,6 +61,8 @@ const rules = /** @type {import('eslint').Linter.RulesRecord} */ ({
   '@angular-eslint/sort-keys-in-type-decorator': ['error'],
   // previously crashed on Signal Forms destructuring; verified fixed by test/lint.test.mjs
   '@angular-eslint/reactive-context-must-read-signal': 'error',
+  // added on a plugin update
+  '@angular-eslint/no-global-document': 'error',
 });
 
 export default rules;
