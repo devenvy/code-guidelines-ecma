@@ -76,6 +76,8 @@ const rules = /** @type {import('eslint').Linter.RulesRecord} */ ({
   'import-x/avoid-namespace-import': 'error',
   // `export * from` makes the API whatever the other module exports; name the exports
   'import-x/avoid-re-export-all': 'error',
+  // added on a plugin update
+  'import-x/no-self-package-import': 'error',
 });
 
 export default rules;
